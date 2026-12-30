@@ -1,0 +1,19 @@
+{
+  "name": "topic-06-locators-task",
+  "version": "1.0.0",
+  "description": "Homework starter for Playwright locators: a local tasks page and GreenCity home page.",
+  "private": true,
+  "scripts": {
+    "tasks": "npx playwright open tasks.html",
+    "check": "node scripts/check-homework.mjs",
+    "test": "node scripts/check-homework.mjs && playwright test",
+    "test:simple": "node scripts/check-homework.mjs && playwright test tests/seed.spec.ts tests/tasks.spec.ts tests/homework.spec.ts",
+    "test:greencity": "node scripts/check-homework.mjs && playwright test tests/greencity.spec.ts tests/homework.spec.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
